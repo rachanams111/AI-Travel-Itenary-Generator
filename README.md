@@ -1,4 +1,4 @@
-# AI Travel Planner 🧳🗺️
+# AI Travel Planner
 
 ## Overview
 AI Travel Planner is a smart assistant that helps users create customized travel itineraries based on their preferences. Using natural language input, it generates day-wise plans, suggests hotels and activities, and even supports Q&A about the plan.
